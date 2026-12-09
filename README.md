@@ -29,8 +29,8 @@
 
 **설계하면서 고민한 것**
 
-- AI 리뷰의 머지 필수 지적을 PR 시점 코드로 재검토하고, 근거 있는 반증만 제외합니다. [리뷰 검증 코드](https://github.com/JSL107/personal_agents/blob/main/src/agent/code-reviewer/application/review-pull-request.usecase.ts)
-- 승인 작업의 중복 실행을 막고 처리 단계를 기록해, 중단된 반영을 이어갈 수 있도록 했습니다. [승인 흐름 코드](https://github.com/JSL107/personal_agents/blob/main/src/preview-gate/application/apply-preview.usecase.ts)
+- AI 리뷰의 머지 필수 지적을 PR 시점 코드로 재검토하고, 근거 있는 반증만 제외합니다. [리뷰 재검토 설계](https://github.com/JSL107/personal_agents/blob/main/DESIGN-CASES.md#ai-리뷰의-머지-필수-지적-재검토)
+- 승인 작업의 중복 실행을 막고 처리 단계를 기록해, 중단된 반영을 이어갈 수 있도록 했습니다. [승인 작업 설계](https://github.com/JSL107/personal_agents/blob/main/DESIGN-CASES.md#승인-작업의-중복-실행-방지와-재개)
 
 ## Stack
 
