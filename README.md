@@ -27,6 +27,11 @@
 - 과거 작업을 pgvector로 검색해 다음 작업의 맥락으로 활용합니다.
 - 외부 시스템에 반영하는 작업에는 Slack 승인 단계를 둡니다.
 
+**설계하면서 고민한 것**
+
+- AI 리뷰의 머지 필수 지적을 PR 시점 코드로 재검토하고, 근거 있는 반증만 제외합니다. [리뷰 검증 코드](https://github.com/JSL107/personal_agents/blob/main/src/agent/code-reviewer/application/review-pull-request.usecase.ts)
+- 승인 작업의 중복 실행을 막고 처리 단계를 기록해, 중단된 반영을 이어갈 수 있도록 했습니다. [승인 흐름 코드](https://github.com/JSL107/personal_agents/blob/main/src/preview-gate/application/apply-preview.usecase.ts)
+
 ## Stack
 
 - **서버:** TypeScript · NestJS
